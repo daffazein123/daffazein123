@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm M Daffa Assdqi Zein👋
 
-<!--
-**daffazein123/daffazein123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa Sistem Informasi yang tertarik pada pengembangan sistem informasi, UI/UX, dan manajemen proyek.
 
-Here are some ideas to get you started:
+## 🚀 My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Role | Description |
+|---|---|---|
+| [SIPADU](https://github.com/daffazein123/SIPADU) | Project Developer – Internship | Sistem Pengarsipan Dokumen Perencanaan berbasis Laravel |
+| TerasCaffe | Collaborator – Team Project | Pengembangan aplikasi bersama tim |
+| PM Cafe Teras House | Capstone Project | Sistem POS berbasis QR Code meja |
+
+## 🛠️ Technologies
+
+- PHP
+- Laravel
+- MySQL
+- HTML & CSS
+- JavaScript
+- Bootstrap
+- Git & GitHub
+
+## 🎓 About Me
+
+- Information Systems Student
+- Interested in System Development
+- Interested in UI/UX Design
+- Interested in Project Management
