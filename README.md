@@ -8,7 +8,6 @@ Mahasiswa Sistem Informasi yang tertarik pada pengembangan sistem informasi, UI/
 |---|---|---|
 | [SIPADU](https://github.com/daffazein123/SIPADU) | Project Developer – Internship | Sistem Pengarsipan Dokumen Perencanaan berbasis Laravel |
 | [PM Cafe Teras House](LINK_REPOSITORY) | Project Manager – Capstone Project | Sistem POS berbasis QR Code meja |
-| Capstone Project | PM Cafe Teras House | Sistem POS berbasis QR Code meja |
 
 ## 🛠️ Technologies
 
