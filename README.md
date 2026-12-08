@@ -1,6 +1,6 @@
 # Hi, I'm M Daffa Assdqi Zein👋
 
-Mahasiswa Sistem Informasi yang tertarik pada pengembangan sistem informasi, UI/UX, dan manajemen proyek.
+Mahasiswa Sistem Informasi yang tertarik pada pengembangan sistem informasi dan manajemen proyek.
 
 ## 🚀 My Projects
 
@@ -23,5 +23,4 @@ Mahasiswa Sistem Informasi yang tertarik pada pengembangan sistem informasi, UI/
 
 - Information Systems Student
 - Interested in System Development
-- Interested in UI/UX Design
 - Interested in Project Management
